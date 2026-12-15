@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #080808;
+    background-color: #ffffff;
+}
+
+.hero {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 545px;
+    margin: 0 auto;
+    padding: 70px 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 535px;
+}
+
+.hero-content h1 {
+    margin: 0 0 14px;
+    font-size: 46px;
+    line-height: 1.04;
+    font-weight: 700;
+    letter-spacing: -1.3px;
+}
+
+.hero-content p {
+    margin: 0 0 16px;
+    color: #526174;
+    font-size: 18px;
+    line-height: 1.67;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.button {
+    padding: 12px 24px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.button-primary {
+    color: #ffffff;
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.button-default {
+    color: #526174;
+    background-color: #ffffff;
+    border-color: #7b8794;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsive layout for tablets and mobile screens */
+@media (max-width: 800px) {
+    .hero {
+        min-height: auto;
+        padding: 55px 28px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 560px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .button {
+        padding: 10px 18px;
+        font-size: 16px;
+    }
+}
